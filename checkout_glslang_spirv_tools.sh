@@ -2,7 +2,7 @@
 # Copyright 2016-2021 The Khronos Group Inc.
 # SPDX-License-Identifier: Apache-2.0
 
-GLSLANG_REV=31b9aacfaf3adf9c514f53d0f43f390a578f00f1
+GLSLANG_REV=0e2dd9e961adce7b9e343723af908d4c26e0217a
 SPIRV_TOOLS_REV=ef96ed763b43b59b33b31b362f09a02b729fa1c9
 SPIRV_HEADERS_REV=04fd3caa1e8267e4d95c806cad901181728e1006
 PROTOCOL=https
@@ -16,7 +16,7 @@ else
 	echo "Cloning glslang revision $GLSLANG_REV."
 	mkdir -p external
 	cd external
-	git clone $PROTOCOL://github.com/KhronosGroup/glslang.git
+	git clone $PROTOCOL://github.com/congcq/glslang.git
 	cd glslang
 	git checkout $GLSLANG_REV
 fi
